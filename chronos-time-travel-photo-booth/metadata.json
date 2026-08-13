@@ -1,0 +1,10 @@
+{
+  "name": "Chronos Time-Travel Photo Booth",
+  "description": "Step into the time-travel photo booth: capture your portrait, analyze your facial era match with Gemini Pro, and seamlessly insert your face into historical eras and custom time periods with AI image editing.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
